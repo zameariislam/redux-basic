@@ -28,7 +28,7 @@ const counterSlice=createSlice({
          incrementByValue:(state,actions:PayloadAction <number>)=>{
 
 
-            console.log(actions)
+           
             state.value=state.value+actions.payload
 
         }
